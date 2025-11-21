@@ -1,0 +1,33 @@
+# Large dataset files
+*.csv
+AIML Dataset.csv
+
+# Model files
+*.pkl
+fraud_detection_pipeline.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
